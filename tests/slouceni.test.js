@@ -11,10 +11,11 @@ test('historie se sjednotí bez duplicit podle data + výsledku', () => {
 });
 
 test('text, odpověď, klíčové body, zdroj a stav z importu; postup podle nejnovějšího záznamu', () => {
-  const mistni = { id: 'a', otazka: 'stará', odpoved: 'stará', klicove_body: [], zdroj: 's', stav: 'nova', prihradka: 3, pristi: '2026-11-20', historie: [z('2026-11-06', 'spravne')] };
-  const imp = { id: 'a', otazka: 'nová', odpoved: 'nová', klicove_body: ['x'], zdroj: 'n', stav: 'v_opakovani', prihradka: 1, pristi: '2026-11-08', historie: [z('2026-11-01', 'spravne')] };
+  const mistni = { id: 'a', tema: 'RCD a jištění', otazka: 'stará', odpoved: 'stará', klicove_body: [], zdroj: 's', stav: 'nova', prihradka: 3, pristi: '2026-11-20', historie: [z('2026-11-06', 'spravne')] };
+  const imp = { id: 'a', tema: 'ochrana před úrazem', otazka: 'nová', odpoved: 'nová', klicove_body: ['x'], zdroj: 'n', stav: 'v_opakovani', prihradka: 1, pristi: '2026-11-08', historie: [z('2026-11-01', 'spravne')] };
   const v = sloucitKartu(mistni, imp);
   assert.equal(v.otazka, 'nová');
+  assert.equal(v.tema, 'ochrana před úrazem'); // přeřazení do jednotky přijde z importu
   assert.deepEqual(v.klicove_body, ['x']);
   assert.equal(v.stav, 'v_opakovani');
   assert.equal(v.prihradka, 3); // nejnovější záznam je místní

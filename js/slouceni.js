@@ -2,7 +2,7 @@
 // (sdílí ho i ranní otázky v Claude), proto se karty ukládají celé
 // včetně polí, kterým aplikace nerozumí, a v původním pořadí.
 
-const OBSAH = ['otazka', 'moznosti', 'spravna', 'odpoved', 'klicove_body', 'zdroj', 'stav'];
+const OBSAH = ['tema', 'otazka', 'moznosti', 'spravna', 'odpoved', 'klicove_body', 'zdroj', 'stav'];
 
 /** Základní kontrola, že jde o karty.json. Vrací seznam chyb (prázdný = OK). */
 export function zkontrolovat(data) {
