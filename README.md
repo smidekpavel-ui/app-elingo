@@ -59,7 +59,7 @@ ne v Safari.
   proto se pokažená karta vrací za 7 dní. Odložená karta se vrátí až po měsíci.
 - **Série:** den se počítá po dokončení aspoň jedné lekce, 1 den volna týdně sérii
   nepřeruší. Denní cíl a XP jsou jen v aplikaci, ne v souboru.
-- **Import:** slučuje podle `id`. Text otázky, odpověď, klíčové body, zdroj a stav
+- **Import:** slučuje podle `id`. Téma, text otázky, odpověď, klíčové body, zdroj a stav
   z importu, historie sjednocená bez duplicit (datum + výsledek), přihrádka a `pristi`
   od strany s nejnovějším záznamem. Odložených karet se nedotkne.
 - **Export:** přesně stejný formát jako vstup (včetně `nastaveni`, `serie`
